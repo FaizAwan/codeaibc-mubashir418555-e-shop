@@ -1,2 +1,5 @@
-# codeaibc-mubashir418555-e-shop
-e shop by Munashir Sanjrani
+# e shop
+
+Built by **Munashir Sanjrani** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/mubashir418555/e-shop/
